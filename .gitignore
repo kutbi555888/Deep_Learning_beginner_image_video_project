@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+Thumbs.db
+
+
+# Virtual environmentlar yuklanmasin
+my_envi/
+env_file/
+*/my_envi/
+*/env_file/
+
+# Large/raw datasets should stay out of git
+image_dl_project/data/
+video_dl_project/data/
+
+
+# Dataset papkalar yuklanmasin
+data/
+*/data/
+
+# Optional local notebook and OS noise
+.ipynb_checkpoints/
